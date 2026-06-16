@@ -43,6 +43,8 @@ return {
       ["gx"] = "actions.open_external",
       ["g."] = "actions.toggle_hidden",
       ["g\\"] = "actions.toggle_trash",
+      -- Yank relative path
+      ["yp"] = { "actions.yank_entry", opts = { modify = ":." }, desc = "Yank relative path" },
       -- Quick quit
       ["q"] = "actions.close",
     },
